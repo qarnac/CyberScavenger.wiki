@@ -1,0 +1,1 @@
+This page is created to summarize the structure of the project.
