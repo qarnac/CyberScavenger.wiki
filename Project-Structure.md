@@ -1,6 +1,7 @@
 This page is created to summarize the structure of the project, which is organized in the following folders:
 * The html folder contains html templates that are used to display pages for users. Each template retrieves information from the database via functions in corresponding files in the js folder and the php folder.
-* The js folder contains JavaScript files.
+* The js folder contains JavaScript files that are used to dynamically change content of the pages.
+* the php file contains php files which are used to exchange information with the database.
 
 Here's the summary of files in the html folder:
 * activityView.html - The popup box for a selected activity, with questions/answers and photo. Also has a button to edit the information (unlike for publicActivityView.html)
