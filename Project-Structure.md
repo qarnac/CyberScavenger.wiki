@@ -2,5 +2,50 @@ This page is created to summarize the structure of the project, which is organiz
 * The html folder contains html templates that are used to display pages for users. Each template retrieves information from the database via functions in corresponding files in the js folder and the php folder.
 * The js folder contains JavaScript files.
 
-Here's the summary of main files in the html folder:
-* index.htm - 
+Here's the summary of files in the html folder:
+* activityView.html - The popup box for a selected activity, with questions/answers and photo. Also has a button to edit the information (unlike for publicActivityView.html)
+* createActivity.html - Where students add their activity to the hunt. Giving team members' names, answering questions, and uploading pictures
+* createHunt.html - Where teachers create a new hunt. Setting title, date, student usernames and passwords, and questions.
+* header.html - The "CyberScavenger" header at the top of any page. Also loads the stylesheet, json2.js, and getConstants.js
+* huntInformation.html - display title of a hunt, the student's username and password, when the assignment is due, and any activities created by the student
+* index.html - The main page, used if the user isn't logged in.
+* log_in_form.html - Used for logging in as a student or teacher
+* newActivityControl.html - Used to add a new field trip area
+* publicActivityView.html - The popup box for a selected activity, with questions/answers and photo
+* teacher.html - The page that teachers see once logged in, allowing them to add new hunts
+* user.html - The page that students see once logged in, allowing them to upload photos to a selected field trip.
+
+
+Here's the summary of the files in the js folder:
+ * activity.js - ?Used for students adding things to their hunts?, teachers adding feedback, editing the students' hunts, and uploading
+ * createActivityMap.js	- Finds and sets all of the placemarks (and info) for a selected hunt.
+ * createKML.js	- Unused
+ * dragdrop.js	- Drag & drop functionality (where?), has global object "morc" with image info, which will be set in wscript, and used in upload.php
+ * geocompress.js - Compresses data in the "morc" object, and finds the geolocation of the image
+ * getConstants.js - turns constants.json into a global variable (called?), used by other js files (for?)
+ * hunt.js - Used for making new hunts
+ * jpegmeta.js - Library. Parses meta-data from jpeg files 
+ * json2.js - Encoder and decoder (doing what?)
+ * login.js - Used by index.php, for logging in. 
+ * main.js - Common scripts. Gets a list of hunts, allows choosing a hunt, creates dom elements, searches arrays for specific elements, or for an element's sid.
+ * mapFunctions.js - Initializes map, shows hunt boundaries, moves map, accepts new hunts, edit entries, converts coordinates
+ * publicView.js - Called on page load. For non-logged-in users. Initializes map and table areas, has the login, search, and updates the table content
+ * studentActivityList.js - Used for querying the server for a list of activities done by a student, and for creating a new activity.
+ * wscript.js - Validates student activity submissions, processes activity selection, submits form+image data to server
+
+Here's the summary of the files in the php folder:
+* createHunt.php - Used to allow teachers to make a new hunt
+* getActivity.php - ?
+* getAllActivitiesFromHunt.php - Reads from database all of the activities from a selected hunt
+* getAllHunts.php - Reads all the hunt data from the database
+* getConstants.php - Gets+decodes the contents from constants.json
+* getHunts.php - For a specified student or teacher, get all of the hunts in which they were involved.
+* getStudentActivities.php - Gets from the database all activities that the logged-in user has submitted.
+* getStudentForHunt.php - Reads from database all of the students from a selected hunt
+* image.php - ?		
+* login.php - Logs in	
+* logout.php - Logs out
+* teacher_upload.php - Updates the status of the activity (?)
+* updateActivity.php - ?
+* updateImage.php - Updates lat/lon and the google maps image
+* user_upload.php - Takes JS data and updates database and images
