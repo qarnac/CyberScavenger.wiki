@@ -7,11 +7,13 @@ Here's the summary of files in the html folder:
 * activityView.html - The popup box for a selected activity, with questions/answers and photo. Also has a button to edit the information (unlike for publicActivityView.html)
 * createActivity.html - Where students add their activity to the hunt. Giving team members' names, answering questions, and uploading pictures
 * createHunt.html - Where teachers create a new hunt. Setting title, date, student usernames and passwords, and questions.
+* forgot_password_form.html - Form that is shown when the token is valid for resetting the password.
 * header.html - The "CyberScavenger" header at the top of any page. Also loads the stylesheet, json2.js, and getConstants.js
 * huntInformation.html - display title of a hunt, the student's username and password, when the assignment is due, and any activities created by the student
 * index.html - The main page, used if the user isn't logged in.
 * log_in_form.html - Used for logging in as a student or teacher
 * newActivityControl.html - Used to add a new field trip area
+* noHunt.html - Brief tutorial shown for the teacher if he or she haven't created a hunt yet.
 * publicActivityView.html - The popup box for a selected activity, with questions/answers and photo
 * teacher.html - The page that teachers see once logged in, allowing them to add new hunts
 * user.html - The page that students see once logged in, allowing them to upload photos to a selected field trip.
@@ -46,7 +48,14 @@ Here's the summary of the files in the php folder:
 * image.php - ?		
 * login.php - Logs in	
 * logout.php - Logs out
+* removeActivity.php - Allows teachers to remove unappropriated student activities
+* removeHunt.php - Allows teachers to remove hunts.
+* reset.php - Get the token sent by e-mail and allows the teacher to update her or his password.
 * teacher_upload.php - Updates the status of the activity (?)
 * updateActivity.php - ?
 * updateImage.php - Updates lat/lon and the google maps image
+* updateHunt.php - Allows teachers to update informations about the Hunt
+* updateHuntMap.php - Allows teachers to update the boundaries of the hunt
 * user_upload.php - Takes JS data and updates database and images
+* sendEmail.php - Send e-mail to the teacher if he or she clicks in the Forgot Password label and also generates token to be validated by the user.
+
